@@ -78,46 +78,19 @@ disponible**, proche des attentes du monde professionnel.
 ---
 
 ## Structure du projet
-
-└── Infra
-    ├── Docs
-    │   ├── images
-    │   │   ├── FLOW_LOGS.png
-    │   │   ├── FLOW_LOGS02.png
-    │   │   ├── NACL.png
-    │   │   ├── NACL_02.png
-    │   │   ├── NACL_03.png
-    │   │   ├── NACL_04.png
-    │   │   ├── SG_ALB.png
-    │   │   ├── SG_APP.png
-    │   │   ├── SG_DB.png
-    │   │   └── SPRINT02_NETWORKING.png
-    │   └── sprint-2-security.md
-    ├── README.md
-    └── terraform
-        ├── envs
-        │   └── dev
-        │       ├── main.tf
-        │       ├── outputs.tf
-        │       ├── providers.tf
-        │       ├── terraform.tfvars
-        │       ├── variables.tf
-        │       └── versions.tf
-        └── modules
-            └── network
-                ├── main.tf
-                ├── outputs.tf
-                └── variables.tf
-
-
+Le projet est structuré selon les bonnes pratiques Terraform :
+- Séparation environnements / modules
+- Modules réutilisables
+- Infrastructure documentée
+  
 ---
 
-## Ce que démontre ce projet
-- Conception réseau AWS niveau entreprise
-- Compréhension des flux et de la sécurité cloud
-- Maîtrise des bonnes pratiques Terraform
-- Capacité à documenter et expliquer ses choix
-- Approche orientée **Cloud Security**
+## Compétences démontrées
+- Conception d’une architecture réseau AWS sécurisée (niveau entreprise)
+- Mise en œuvre des contrôles réseau : Security Groups, NACL, Flow Logs
+- Application des principes de sécurité cloud (least privilege, isolation, audit)
+- Structuration d’un projet Terraform modulaire et maintenable
+- Capacité à documenter et justifier des choix d’architecture sécurité
 
 ---
 
